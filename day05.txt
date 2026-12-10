@@ -1,0 +1,19 @@
+Linux folders, explained like a city 🏙️
+
+Day 5 of 90: The Linux file system tour
+🌳 /  the root, where everything starts
+🏠 /home  where users live (your stuff: /home/you)
+⚙️ /etc  config files for almost everything
+📦 /var  logs pile up in /var/log. Something broke? Look here first.
+🧰 /bin and /usr  where your commands live
+📝 /tmp  the scratch pad. It can vanish after a restart.
+👑 /root  the admin's home. Not the same as /
+
+Lost? pwd shows where you are, ls looks around, cd moves you.
+
+💾 Save this for your next SSH session.
+💬 Ever lost a file in /tmp? Confess below.
+
+Tomorrow: 10 commands you'll use every day. Follow @opsbot.daily
+
+#devops #linux #learnlinux #linuxcommands #sysadmin #cloudcomputing #learndevops #techcareers #careerswitch

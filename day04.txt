@@ -1,0 +1,21 @@
+Your phone, most websites and the world's fastest supercomputers all have one thing in common 🐧
+
+Day 4 of 90: Why Linux runs the cloud
+✅ Free: costs nothing to run
+✅ Open source: anyone can read and improve it
+✅ Rock solid: servers run for months without a restart
+
+Two words you'll hear daily:
+⚙️ Kernel = the engine (talks to the hardware)
+🚗 Distro = the whole car (kernel + tools + apps)
+
+At work you'll meet Ubuntu, Red Hat and Amazon Linux.
+And servers have no screen and no mouse. Just a terminal. ⌨️
+
+Practice for free: a VM, WSL on Windows, or a free-tier cloud server.
+
+💬 Which one are you using to practice? Tell me below.
+
+Tomorrow: a quick tour of the Linux file system. Follow @opsbot.daily
+
+#devops #linux #learnlinux #ubuntu #redhat #aws #cloudcomputing #learndevops #techcareers #careerswitch

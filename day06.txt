@@ -1,0 +1,21 @@
+10 Linux commands that get you through any server ⌨️ (speed run)
+
+Day 6 of 90: 10 commands you'll use every day
+1️⃣ pwd  where am I?
+2️⃣ ls  look around
+3️⃣ cd  move to a folder
+4️⃣ mkdir  make a folder
+5️⃣ touch  make an empty file
+6️⃣ cp  copy
+7️⃣ mv  move or rename
+8️⃣ rm  delete. No recycle bin. Check twice, delete once.
+9️⃣ cat  print a file
+🔟 grep  find matching lines (grep ERROR app.log)
+⭐ Bonus: sudo runs a command as the admin. Use it with respect.
+
+💾 Save this and try every one today.
+💬 Which command has burned you before? 👀
+
+Tomorrow is Tuesday: Quiz #1 on everything from Days 1 to 6. Follow @opsbot.daily
+
+#devops #linux #linuxcommands #bash #terminal #sysadmin #learndevops #learnlinux #techcareers #careerswitch
