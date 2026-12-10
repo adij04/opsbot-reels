@@ -14,6 +14,6 @@ Lost? pwd shows where you are, ls looks around, cd moves you.
 💾 Save this for your next SSH session.
 💬 Ever lost a file in /tmp? Confess below.
 
-Tomorrow: 10 commands you'll use every day. Follow @opsbot.daily
+Tomorrow: 10 commands you'll use every day. Follow @learndevops.daily
 
 #devops #linux #learnlinux #linuxcommands #sysadmin #cloudcomputing #learndevops #techcareers #careerswitch

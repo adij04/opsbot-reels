@@ -6,6 +6,6 @@ Covers Days 1 to 6: what DevOps is, the delivery lifecycle, the roadmap, why Lin
 🔁 Missed one? Rewatch that day's reel, they're all on the page.
 📤 Send this to a friend who's learning DevOps with you.
 
-Week 2 starts tomorrow. Follow @opsbot.daily
+Week 2 starts tomorrow. Follow @learndevops.daily
 
 #devops #devopsquiz #linux #learndevops #techquiz #linuxcommands #cloudcomputing #techcareers #careerswitch

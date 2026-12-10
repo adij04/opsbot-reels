@@ -16,6 +16,6 @@ Day 6 of 90: 10 commands you'll use every day
 💾 Save this and try every one today.
 💬 Which command has burned you before? 👀
 
-Tomorrow is Tuesday: Quiz #1 on everything from Days 1 to 6. Follow @opsbot.daily
+Tomorrow is Tuesday: Quiz #1 on everything from Days 1 to 6. Follow @learndevops.daily
 
 #devops #linux #linuxcommands #bash #terminal #sysadmin #learndevops #learnlinux #techcareers #careerswitch
