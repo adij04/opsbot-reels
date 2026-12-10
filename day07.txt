@@ -1,0 +1,11 @@
+QUIZ #1 🧠 10 questions on Week 1. You get 3 seconds each. No pausing! 😉
+
+Covers Days 1 to 6: what DevOps is, the delivery lifecycle, the roadmap, why Linux, the file system and the 10 everyday commands.
+
+💬 Comment your score out of 10. Be honest.
+🔁 Missed one? Rewatch that day's reel, they're all on the page.
+📤 Send this to a friend who's learning DevOps with you.
+
+Week 2 starts tomorrow. Follow @opsbot.daily
+
+#devops #devopsquiz #linux #learndevops #techquiz #linuxcommands #cloudcomputing #techcareers #careerswitch

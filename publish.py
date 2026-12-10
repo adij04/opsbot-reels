@@ -27,9 +27,9 @@ now = datetime.datetime.now(IST)
 due = [p for p in schedule if p["folder"] not in posted and datetime.datetime.strptime(p["post_at"], "%Y-%m-%d %H:%M").replace(tzinfo=IST) <= now]
 if not due: print("Nothing due."); sys.exit(0)
 p = due[0]; f = p["folder"]
-video, cover = f"{BASE}/posts/{f}/video.mp4", f"{BASE}/posts/{f}/cover.png"
+video, cover = f"{BASE}/{f}.mp4", f"{BASE}/{f}.png"
 if not url_ok(video): sys.exit(f"Video not reachable yet: {video} (is GitHub Pages on?)")
-caption = open(f"posts/{f}/caption.txt", encoding="utf-8").read().strip()
+caption = open(f"{f}.txt", encoding="utf-8").read().strip()
 params = dict(media_type="REELS", video_url=video, caption=caption, share_to_feed="true")
 if url_ok(cover): params["cover_url"] = cover
 c = call("POST", f"{USER}/media", **params)["id"]
