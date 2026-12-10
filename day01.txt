@@ -1,0 +1,14 @@
+DevOps isn't a tool. It's how great teams ship software. 🚀
+
+Day 1 of 90: What DevOps really is
+🔹 Dev wants to ship fast. Ops wants stability.
+🔹 DevOps breaks the wall between them: one team, one goal.
+🔹 The 5 pillars: CALMS (Culture, Automation, Lean, Measurement, Sharing)
+🔹 The job: CI/CD pipelines, infrastructure as code, containers in the cloud, monitoring.
+
+Switching into DevOps? Follow along: one concept every day, from basics to job-ready.
+Every Tuesday there's a quiz on everything covered so far.
+
+💬 Comment your current role and what you want to learn first!
+
+#devops #devopsengineer #learndevops #cloudcomputing #cicd #kubernetes #docker #aws #sre #techcareers #careerswitch #softwareengineering

@@ -1,0 +1,20 @@
+You hit save. Then what? 🚗 Your code's 8-stop road trip to production.
+
+Day 2 of 90: The software delivery lifecycle
+1️⃣ Plan: decide what to build, and why
+2️⃣ Code: write it
+3️⃣ Build: turn code into something that runs
+4️⃣ Test: break it before users do
+5️⃣ Release: package a version
+6️⃣ Deploy: ship it to the servers
+7️⃣ Operate: keep it running
+8️⃣ Monitor: watch it in the real world
+🔁 Then monitoring feeds the next plan. It's a loop, not a line.
+
+DevOps makes every lap faster with automation at each stop.
+
+💬 Which stop slows your team down the most?
+
+Tomorrow: the full DevOps roadmap in 60 seconds. Follow along!
+
+#devops #sdlc #cicd #devopsengineer #learndevops #softwareengineering #cloudcomputing #techcareers #careerswitch #automation

@@ -1,0 +1,23 @@
+The entire DevOps roadmap, explained like a video game 🎮
+
+Day 3 of 90: The DevOps roadmap in 60 seconds
+🟨 Level 1: Linux
+🟦 Level 2: Networking
+🟧 Level 3: Git
+🟩 Level 4: Scripting
+🔁 Level 5: CI/CD
+📦 Level 6: Docker
+☸️ Level 7: Kubernetes
+☁️ Level 8: Cloud
+🧱 Level 9: Terraform
+📈 Level 10: Monitoring
+🛡️ Final boss: Security
+
+Pro tip: don't try to learn it all at once. One level at a time.
+
+💾 Save this so you always know what's next.
+💬 Which level are you on right now?
+
+Tomorrow, Level 1 begins: why Linux runs the cloud. Follow @opsbot.daily
+
+#devops #devopsroadmap #learndevops #linux #docker #kubernetes #aws #terraform #cicd #techcareers #careerswitch
