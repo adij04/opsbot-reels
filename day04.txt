@@ -16,6 +16,6 @@ Practice for free: a VM, WSL on Windows, or a free-tier cloud server.
 
 💬 Which one are you using to practice? Tell me below.
 
-Tomorrow: a quick tour of the Linux file system. Follow @opsbot.daily
+Tomorrow: a quick tour of the Linux file system. Follow @learndevops.daily
 
 #devops #linux #learnlinux #ubuntu #redhat #aws #cloudcomputing #learndevops #techcareers #careerswitch

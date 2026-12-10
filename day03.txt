@@ -18,6 +18,6 @@ Pro tip: don't try to learn it all at once. One level at a time.
 💾 Save this so you always know what's next.
 💬 Which level are you on right now?
 
-Tomorrow, Level 1 begins: why Linux runs the cloud. Follow @opsbot.daily
+Tomorrow, Level 1 begins: why Linux runs the cloud. Follow @learndevops.daily
 
 #devops #devopsroadmap #learndevops #linux #docker #kubernetes #aws #terraform #cicd #techcareers #careerswitch
