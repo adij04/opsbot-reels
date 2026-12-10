@@ -1,0 +1,25 @@
+name: Post Reel
+on:
+  schedule:
+    - cron: "35 5 * * *"    # 11:05 AM IST (weekend posts)
+    - cron: "35 14 * * *"   # 8:05 PM IST (weekday posts)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: post-reel
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post the due Reel
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: python3 publish.py
+      - name: Save what was posted
+        run: |
+          git config user.name "opsbot"; git config user.email "opsbot@users.noreply.github.com"
+          git add posted.json
+          git diff --cached --quiet || (git commit -m "Posted reel" && git push)
