@@ -1,8 +1,7 @@
 name: Post Reel
 on:
   schedule:
-    - cron: "35 5 * * *"    # 11:05 AM IST (weekend posts)
-    - cron: "35 14 * * *"   # 8:05 PM IST (weekday posts)
+    - cron: "5 * * * *"
   workflow_dispatch: {}
 permissions:
   contents: write
