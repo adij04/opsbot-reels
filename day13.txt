@@ -1,0 +1,19 @@
+Bots are guessing your server's password right now. Unless there isn't one. 🔑
+
+Day 13 of 90: SSH and keys
+🔹 SSH lets you log in to a remote server securely from your own terminal
+🔹 Keys beat passwords: a private key (stays on your laptop) and a public key (safe to share)
+🔹 ssh-keygen makes the pair, then you put the public key on the server (~/.ssh/authorized_keys)
+🔹 Bonus: ~/.ssh/config gives servers nicknames, scp copies files over SSH
+🚫 Never share your private key. Never commit it to Git.
+
+🎯 Key takeaway: your private key never leaves your laptop.
+
+💾 Save this before you launch your first server.
+💬 Have you ever leaked a key by accident? We won't judge.
+
+👋 New here? Welcome to Learn DevOps Daily: one DevOps lesson a day, from zero to hero. Every video works on its own.
+
+Tomorrow is Tuesday: Quiz #2. Follow @learndevops.daily
+
+#devops #linux #ssh #sshkeys #security #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch

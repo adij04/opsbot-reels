@@ -1,0 +1,11 @@
+Think you know Linux? Prove it. 🧠 10 questions, 3 seconds each, no pausing! 😉
+
+Covers Days 1 to 13, mostly Week 2: file permissions, users and sudo, processes and systemd, package managers, grep and pipes, and SSH keys.
+
+💬 Comment your score out of 10. Be honest.
+🔁 Missed one? Rewatch that day's reel, they're all on the page.
+📤 Challenge a friend to beat your score.
+
+Week 3 starts tomorrow: how the internet actually works. Networking! Follow @learndevops.daily
+
+#devops #linux #devopsquiz #quiz #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch
