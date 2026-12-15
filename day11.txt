@@ -1,0 +1,19 @@
+One line. Thousands of programs. Installed in seconds. 📦
+
+Day 11 of 90: Package managers
+🔹 A package manager downloads, installs and updates software for you
+🔹 Ubuntu and Debian: apt
+🔹 Red Hat and Amazon Linux: dnf (older: yum)
+🔹 Packages come from repositories. Refresh the list first: sudo apt update
+⚠️ Updating a live server can break your app. Test first, and pin the version of anything critical.
+
+🎯 Key takeaway: update the package list first, then install.
+
+📤 Send this to a friend who's switching to Linux.
+💬 Which distro do you use most?
+
+👋 New here? Welcome to Learn DevOps Daily: one DevOps lesson a day, from zero to hero. Every video works on its own.
+
+Tomorrow: grep, awk, sed and pipes. Follow @learndevops.daily
+
+#devops #linux #apt #packagemanager #ubuntu #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch

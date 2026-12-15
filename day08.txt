@@ -1,0 +1,20 @@
+Right command. Right file. And Linux still says no? 🔒 Here's the one-line fix.
+
+Day 8 of 90: File permissions and chmod
+🔹 Every file has 3 permissions: r (read), w (write), x (execute)
+🔹 For 3 audiences: the owner, the group, and everyone else
+🔹 ls -l deploy.sh shows them: -rw-r--r-- means no x, so it can't run
+🔹 Numbers: r = 4, w = 2, x = 1. So 7 = rwx, 5 = r-x, 4 = r--
+🔹 chmod 755 deploy.sh fixes most "can't run my script" errors
+⚠️ chmod 777 means anyone can change the file. It's an open front door.
+
+🎯 Key takeaway: no x, no run. Fix it with chmod 755, never 777.
+
+💾 Save this for the next time Linux says no.
+💬 What's the weirdest permission bug you've hit?
+
+👋 New here? Welcome to Learn DevOps Daily: one DevOps lesson a day, from zero to hero. Every video works on its own.
+
+Tomorrow: who counts as the owner? Users, groups and sudo. Follow @learndevops.daily
+
+#devops #linux #chmod #linuxpermissions #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch

@@ -1,0 +1,19 @@
+One typo. One second. Your whole server? Gone. 💥 Here's the one rule that keeps you safe.
+
+Day 9 of 90: Users, groups and sudo
+🔹 Every user has an ID. They live in /etc/passwd (names and numbers, never passwords)
+🔹 Groups bundle users, so you grant access once for the whole team
+🔹 useradd makes a user, usermod -aG adds them to a group
+🔹 sudo runs just ONE command as root, and logs who ran it
+✅ Golden rule: least privilege. Give only the access that's needed.
+
+🎯 Key takeaway: least privilege. Give only the access that gets the job done.
+
+📤 Send this to someone who still logs in as root.
+💬 Do you use sudo for everything, or only when needed? Be honest.
+
+👋 New here? Welcome to Learn DevOps Daily: one DevOps lesson a day, from zero to hero. Every video works on its own.
+
+Tomorrow: what happens when your app crashes? Processes and systemd. Follow @learndevops.daily
+
+#devops #linux #sudo #linuxusers #learndevops #security #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch

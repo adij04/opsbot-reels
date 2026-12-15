@@ -1,0 +1,19 @@
+2 GB of logs. 1 error hiding inside. Find it in 5 seconds. 🔍
+
+Day 12 of 90: grep, awk, sed and pipes
+🔹 grep ERROR app.log finds the lines that match
+🔹 The pipe | sends one command's output into the next, like a conveyor belt
+🔹 awk '{print $1, $4}' picks columns
+🔹 sed 's/staging/prod/' replaces text
+🔹 grep ERROR app.log | sort | uniq -c shows which error happens most
+
+🎯 Key takeaway: pipes turn small tools into big power.
+
+💾 Save this for the next time a log file fights back.
+💬 What's your favourite one-liner?
+
+👋 New here? Welcome to Learn DevOps Daily: one DevOps lesson a day, from zero to hero. Every video works on its own.
+
+Tomorrow: SSH and keys. Follow @learndevops.daily
+
+#devops #linux #grep #awk #sed #shellscripting #learndevops #sre #devopsengineer #techcareers #careerswitch

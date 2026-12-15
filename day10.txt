@@ -1,0 +1,20 @@
+Your app just crashed. It's 3 AM. Everyone's asleep. 🚨 Here's how Linux brings it back.
+
+Day 10 of 90: Processes and systemd
+🔹 Every running program is a process with a number (PID). ps lists them
+🔹 top shows who's eating your CPU and memory
+🔹 kill <PID> stops a stuck process
+🔹 systemd starts services at boot and restarts them when they crash
+⚙️ systemctl status, start and enable are the 3 you'll use most
+📜 journalctl -u myapp shows why it crashed
+
+🎯 Key takeaway: systemd restarts it, logs explain why.
+
+📤 Share this with the friend who gets paged at night.
+💬 What's the worst thing that crashed on you at night?
+
+👋 New here? Welcome to Learn DevOps Daily: one DevOps lesson a day, from zero to hero. Every video works on its own.
+
+Tomorrow: package managers. Follow @learndevops.daily
+
+#devops #linux #systemd #sre #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch
