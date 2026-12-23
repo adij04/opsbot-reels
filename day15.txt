@@ -1,0 +1,9 @@
+Everyone has typed 192.168.1.1. Almost nobody knows what it is. 🤔 And why does everyone fear the /24?
+
+Day 15 of 90: IP addresses & CIDR, explained simply. The /24 just means "how many addresses live on this street" (256!). Real Python output in the video.
+
+New here? Welcome! Start right here, one DevOps idea a day. 💙
+
+Save this for your next interview 🔖 Tomorrow: DNS, the internet's phonebook.
+
+#devops #networking #ipaddress #cidr #learndevops #sre #cloud #techreels #opsbot
