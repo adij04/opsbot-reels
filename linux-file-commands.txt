@@ -1,0 +1,23 @@
+A server has no mouse so how do you move your files? 🤔
+
+10 Linux file commands
+1️⃣ ls -lah: All files, with sizes and permissions
+2️⃣ cd -: Back to your previous folder
+3️⃣ mkdir -p app/logs/today: Create the whole path at once
+4️⃣ cp -r app backup: Copy a folder and everything in it
+5️⃣ mv old.txt new.txt: Move or rename a file
+6️⃣ find . -name "*.log": Search for files by name
+7️⃣ tail -f app.log: Watch new log lines arrive
+8️⃣ chmod +x run.sh: Make a script executable
+9️⃣ ln -s /var/log logs: Create a shortcut (symbolic link)
+🔟 tar -czf logs.tar.gz logs: Compress a folder into one file
+
+🎯 Key takeaway: look first, then change.
+
+💬 Which one did you not know?
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#linux #linuxcommands #devops #sysadmin #learndevops #devopsengineer #programming #techcareers

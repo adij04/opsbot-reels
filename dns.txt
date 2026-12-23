@@ -1,0 +1,20 @@
+Who tells your computer where google.com is? 🤔
+
+DNS, the internet's phone book
+🔹 Computers use numbers (IP addresses), not names. DNS turns a name into a number
+🔹 The trip: your computer → resolver → root → .com server → the server that owns the name
+🔹 Answers get cached, so the next lookup is instant
+🔹 A = name to IPv4, AAAA = IPv6, CNAME = alias, MX = where email goes
+🔹 Try it: getent hosts localhost. Use dig to ask real DNS servers
+⚠️ Changed a record but still see the old site? That's caching. Lower the TTL before you migrate.
+
+🎯 Key takeaway: DNS turns names into numbers.
+
+💬 Comment DNS if this made it click.
+📤 Send this to a friend who says "it's always DNS".
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#devops #dns #networking #sre #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch

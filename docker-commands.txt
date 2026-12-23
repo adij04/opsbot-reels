@@ -1,0 +1,23 @@
+It works on your laptop so why does it break on the server? 🤔
+
+10 Docker commands
+1️⃣ docker pull nginx: Download an image from a registry
+2️⃣ docker images: List images on your machine
+3️⃣ docker run -d -p 8080:80 nginx: Start a container, port 8080 to 80
+4️⃣ docker ps: See running containers
+5️⃣ docker logs -f web: Follow the container's output
+6️⃣ docker exec -it web sh: Open a shell inside it
+7️⃣ docker stop web: Stop a container gracefully
+8️⃣ docker rm web: Remove a stopped container
+9️⃣ docker build -t app .: Build an image from a Dockerfile
+🔟 docker compose up -d: Start a whole app from one file
+
+🎯 Key takeaway: an image is the recipe, a container is the dish.
+
+💬 Comment DOCKER if you want more.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#docker #devops #containers #dockercommands #learndevops #devopsengineer #programming #techcareers

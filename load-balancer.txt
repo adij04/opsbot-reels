@@ -1,0 +1,17 @@
+One server, a million users how does it survive? 🤔
+
+Load balancers:
+🔹 One front door, many servers behind it
+🔹 Round robin, least connections, IP hash
+🔹 Health checks remove a failing server
+🔹 Nginx, HAProxy, AWS ALB (HTTP) and NLB (TCP)
+
+🎯 Key takeaway: many servers behind one front door.
+
+💬 Which balancer do you use?
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#loadbalancer #devops #cloudcomputing #nginx #aws #systemdesign #learndevops #devopsengineer #techcareers

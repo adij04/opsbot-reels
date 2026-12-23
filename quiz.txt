@@ -1,0 +1,14 @@
+Ten DevOps questions how many can you get right? 🤔
+
+Quiz #3
+Covers IP addresses, DNS, Linux debugging commands, ports, TCP vs UDP, networking tools and Git.
+
+💬 Comment your score out of 10. Be honest.
+🔁 Missed one? Rewatch that reel, they're all on the page.
+📤 Challenge a friend to beat your score.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#devops #devopsquiz #quiz #linux #networking #git #learndevops #devopsengineer #techcareers #careerswitch

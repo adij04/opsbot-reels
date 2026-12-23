@@ -1,0 +1,24 @@
+The app is down how do you find out why? 🤔
+
+10 networking commands
+1️⃣ ping: is the host reachable
+2️⃣ curl -I: fetch only the HTTP headers
+3️⃣ dig: ask DNS for a name's records
+4️⃣ nslookup: a simpler DNS lookup
+5️⃣ traceroute: each hop on the way to a host
+6️⃣ ip addr: this machine's IP addresses
+7️⃣ ip route: the routing table (your default gateway)
+8️⃣ ss -tulpn: listening ports and their programs
+9️⃣ nc -zv host port: is the port open
+🔟 curl -v: the whole request, verbose
+
+🎯 Key takeaway: start simple. Ping, then DNS, then the port.
+
+💾 Save this for your next outage.
+📨 Share it with a teammate who is on call.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#devops #networking #linux #linuxcommands #sre #troubleshooting #learndevops #sysadmin #devopsengineer #techcareers #careerswitch

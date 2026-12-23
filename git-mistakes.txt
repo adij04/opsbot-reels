@@ -1,0 +1,23 @@
+You just broke Git how do you undo it? 🤔
+
+10 Git commands that undo mistakes
+1️⃣ git restore app.py: Discard unstaged changes
+2️⃣ git restore --staged app.py: Unstage, keep your edits
+3️⃣ git commit --amend: Edit the last commit
+4️⃣ git reset --soft HEAD~1: Undo last commit, keep the changes
+5️⃣ git revert HEAD: A new commit that reverses the last
+6️⃣ git stash: Put unfinished work aside
+7️⃣ git stash pop: Bring parked work back
+8️⃣ git switch -: Back to your previous branch
+9️⃣ git reflog: Find commits you thought were lost
+🔟 git blame app.py: Who last changed each line
+
+🎯 Key takeaway: once you have pushed, revert instead of rewriting.
+
+📨 Share it with the teammate who force pushes.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#git #github #devops #gitcommands #versioncontrol #learndevops #developer #programming #techcareers

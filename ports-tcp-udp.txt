@@ -1,0 +1,19 @@
+One server, so many apps how does it know which one you want? 🤔
+
+ports and TCP vs UDP
+🏢 The IP address finds the building. The port picks the door.
+🔢 Ports run from 0 to 65535. Common ones: 22 = SSH, 80 = HTTP, 443 = HTTPS.
+📞 TCP = a phone call: connects first, nothing lost, in order (web, SSH, databases).
+📣 UDP = shouting across a room: faster, no promises (DNS, calls, games).
+🤝 TCP starts with a 3-step handshake: SYN, SYN-ACK, ACK.
+
+🐛 Beginner trap: "my app is running but I can't connect." Check 1) is something listening on that port? 2) does the firewall allow it?
+
+🎯 Key takeaway: IP = the building, port = the door.
+
+💬 Comment PORT if this made it click.
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#devops #networking #tcp #udp #ports #linux #sre #learndevops #cloudcomputing #devopsengineer #techcareers #careerswitch

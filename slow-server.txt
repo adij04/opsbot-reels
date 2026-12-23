@@ -1,0 +1,24 @@
+Your server is crawling which command do you run first? 🤔
+
+10 Linux commands to debug a slow server
+1️⃣ uptime: how busy is it (load average)
+2️⃣ top: live CPU and memory per process
+3️⃣ free -h: memory used and free
+4️⃣ df -h: disk space (a full disk breaks everything)
+5️⃣ du -sh *: which folders are big
+6️⃣ ps aux --sort=-%mem | head: top memory hogs
+7️⃣ vmstat 1: CPU, memory and swap every second
+8️⃣ ss -tulpn: what's listening on which port
+9️⃣ dmesg | tail: recent kernel messages (OOM kills, disk errors)
+🔟 journalctl -u myapp -f: follow a service's logs live
+
+🎯 Key takeaway: check load first, then memory, disk and network.
+
+💾 Save this for your next on-call night.
+💬 Which one do you always run first?
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#devops #linux #linuxcommands #sre #troubleshooting #learndevops #sysadmin #cloudcomputing #devopsengineer #techcareers #careerswitch

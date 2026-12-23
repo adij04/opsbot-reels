@@ -1,0 +1,23 @@
+Your site says five oh two do you know what that means? 🤔
+
+10 HTTP status codes
+1️⃣ 200 OK: The request worked
+2️⃣ 201 Created: Something new was created
+3️⃣ 301 Moved Permanently: Moved to a new address for good
+4️⃣ 400 Bad Request: The request is malformed
+5️⃣ 401 Unauthorized: You need to authenticate
+6️⃣ 403 Forbidden: Known user, no permission
+7️⃣ 404 Not Found: That resource isn't there
+8️⃣ 500 Internal Server Error: Something broke on the server
+9️⃣ 502 Bad Gateway: Proxy got a bad reply from upstream
+🔟 503 Service Unavailable: Can't serve right now
+
+🎯 Key takeaway: 4xx means the client, 5xx means the server.
+
+💾 Save this for your next debugging session.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#http #devops #webdevelopment #api #statuscodes #learndevops #devopsengineer #programming #techcareers

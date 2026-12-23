@@ -1,0 +1,24 @@
+What if you could rewind your code just like a video? 🤔
+
+10 Git commands
+1️⃣ git init: turn a folder into a repo
+2️⃣ git status: see changed and staged files
+3️⃣ git add .: stage every change
+4️⃣ git commit -m "msg": save a snapshot
+5️⃣ git log --oneline: one line per commit
+6️⃣ git diff: line-by-line changes
+7️⃣ git switch -c name: new branch + switch to it
+8️⃣ git merge name: bring a branch into yours
+9️⃣ git pull: fetch and merge remote changes
+🔟 git push: upload your commits
+
+🎯 Key takeaway: the daily loop is status, add, commit, push.
+
+💾 Save this as your Git cheat sheet.
+💬 Comment GIT if you want more Git videos.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#git #github #devops #gitcommands #learngit #versioncontrol #learndevops #devopsengineer #programming #techcareers #careerswitch

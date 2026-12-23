@@ -1,0 +1,17 @@
+Your server just went online so who is already knocking? 🤔
+
+Proxies and firewalls:
+🔹 Forward proxy works for clients, reverse proxy works for servers
+🔹 A firewall allows what you list and blocks the rest
+🔹 sudo ufw allow 22/tcp, then 443/tcp, then sudo ufw enable
+⚠️ Allow SSH before enabling, or you can lock yourself out
+
+🎯 Key takeaway: allow only what you need, deny the rest.
+
+📨 Share this with someone who opens every port.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#firewall #devops #cybersecurity #networking #linux #learndevops #devopsengineer #techcareers

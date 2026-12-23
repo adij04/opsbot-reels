@@ -1,0 +1,17 @@
+On public Wi-Fi who can read your password? 🤔
+
+HTTPS = HTTP inside TLS:
+🔹 HTTP is a postcard (port 80), HTTPS is a sealed letter (port 443)
+🔹 The server shows a certificate signed by a trusted authority
+🔹 Both sides make keys, then everything is encrypted
+🔹 Certificates expire, so automate the renewal
+
+🎯 Key takeaway: TLS keeps data private and proves who you are talking to.
+
+💾 Save this for your next certificate surprise.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#https #tls #ssl #devops #cybersecurity #networking #learndevops #devopsengineer #techcareers

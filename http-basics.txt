@@ -1,0 +1,17 @@
+You click a link what really happens next? 🤔
+
+What HTTP really does:
+🔹 The browser sends a request, the server sends a response
+🔹 GET reads, POST sends or creates, PUT replaces, DELETE removes
+🔹 2xx success, 3xx redirect, 4xx your mistake, 5xx server error
+🔹 curl -I shows only the response headers
+
+🎯 Key takeaway: a request goes out, a response comes back.
+
+💬 Comment HTTP if this made it click.
+
+👋 New here? Welcome to Learn DevOps Daily: two short DevOps videos a day. Every video works on its own.
+
+Follow @learndevops.daily
+
+#http #devops #webdevelopment #networking #learndevops #devopsengineer #programming #techcareers
